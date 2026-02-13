@@ -1,0 +1,12 @@
+<?php
+ob_start();
+session_start();
+include('../includes/config.var.php');
+include('../includes/config.inc.php');
+if(!isset($_SESSION['util_gda_con'])){
+	header('location:'.URL_APP.'login.php?id=0');
+	}
+else{
+	header('location:'.URL_APP.'index.php');
+}
+?>
