@@ -1,0 +1,112 @@
+@charset "utf-8";
+#contenu {
+	height: 100%;
+	width: 100%;
+	background-color: #F0EEEE;
+}
+body {
+	font-size:11.5px;
+	font-family: Ubuntu,Helvetica,sans-serif;
+	background-color: #F0EEEE;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	padding:0;
+}
+#bienvenu{
+	float:right;
+	text-transform:uppercase;
+	font-size:12px;
+	color:#FFF;
+	text-shadow: #333 0 1px 0;
+	margin-right:3px;
+	margin-top:2px;
+	}
+#home{
+	padding-top:8px;
+	padding-bottom:8px;
+	padding-right:5px;
+	padding-left:5px;
+	border-left:1px #333 solid; 
+	}
+#dec{
+	letter-spacing:0.5px;
+	cursor:pointer;
+	padding:3px;
+	}
+#nom{
+	padding-top:8px;
+	padding-bottom:8px;
+	padding-right:5px;
+	padding-left:5px;
+	border-right:1px #333 solid;
+	border-left:1px #333 solid; 
+	}
+#header {
+	background-image: url(../../images/bann.png);
+	height: 60px;
+	padding:0px;
+	width: 100%;
+	
+}
+#head {
+	background-image: url(../../images/bann.png);
+	height: 60px;
+	padding:0;
+	margin:0;
+	width: 100%;
+	
+}
+
+#logo{
+	padding:0px;
+	margin:0px;
+	
+}
+
+.box{
+	border:2px thick #333;
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	border-radius: 10px;
+	width:450px;
+	text-align:right;
+	height: 150px;
+	padding-top:30px
+}
+.label{
+	color: #4C4C4C;
+    text-align: right;
+    white-space: nowrap;}
+input[type="text"], input[type="password"], select, textarea {
+    -moz-box-sizing: border-box;
+    background: none repeat scroll 0 0 #FFFFFF;
+    border: 1px solid #999999;
+    border-radius: 3px 3px 3px 3px;
+    padding: 2px;
+	color: #4C4C4C;
+    white-space: nowrap;	
+	font-size:11.5px;
+	font-family: Ubuntu,Helvetica,sans-serif;
+	width:300px;
+}
+input[type="submit"],input[type="button"] {
+	cursor:pointer;
+	background: none repeat scroll 0 0 #5A5858;
+    border: 1px solid #676767;
+    border-radius: 3px 3px 3px 3px;
+    box-shadow: 0 1px 1px #FFFFFF;
+    color: #FFFFFF;
+    font-size: 1.1em !important;
+    height: 20px;
+    line-height: 16px;
+    margin: 0 0 0 2px;
+    padding: 0 5px;
+    text-align: center;
+	text-align:right;
+	text-shadow:0 1px 0 #FFF;
+}
+input[type="submit"]:hover,input[type="button"]:hover {
+background: none repeat scroll 0 0 #CCCCCC;
+}

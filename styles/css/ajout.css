@@ -1,0 +1,49 @@
+	
+.ajout_inc table	{
+	text-transform:uppercase;
+	vertical-align:top;
+	-khtml-user-select: none;
+	-webkit-user-select: none;
+	-moz-user-select: -moz-none;
+	-ms-user-select: none;
+	user-select: none;
+	color:#464646;
+	text-align:left;
+	font-weight:normal;
+	line-height:10px;
+	font-size:11px;
+	height:25px;
+	border:1px #DBDBDB solid;
+	width:100%;
+	}
+
+
+
+.ajout_inc table tr	{	
+	font-size:10px;
+	height:25px;
+	border:1px #DBDBDB solid;
+	}
+
+.ajout_inc table tr	td{	
+	border:1px #DBDBDB solid;
+	}
+	
+.ajout_inc table th{
+	
+	background:#E5E5E5;
+	text-align:center;
+	}	
+
+#ajout_inc table tbody tr:hover{	
+	background:#E8E8E8;
+	}
+form#formulaire {
+    margin: 15px;
+    border: #CCC 1px solid;
+    background: #EBEBEB;
+    border-radius: 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    padding: 5px;
+}
